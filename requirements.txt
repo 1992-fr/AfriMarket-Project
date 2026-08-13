@@ -1,0 +1,7 @@
+# Dépendances de déploiement pour le dashboard Streamlit (dashboard.py + data_pipeline.py)
+# Versions épinglées = celles testées localement (dashboard vérifié sans erreur avec ces versions).
+# Déploiement Streamlit Community Cloud : ce fichier doit être à la racine du repo, à côté de dashboard.py.
+streamlit==1.60.0
+pandas==3.0.5
+numpy==2.5.1
+plotly==6.9.0
